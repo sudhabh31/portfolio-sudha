@@ -59,8 +59,9 @@ export const experiences: ExperienceItem[] = [
       'Engineered a supervised machine learning process that automated fraud detection and dispatch analysis using unstructured call logs.',
       'Developed a topic-modeling algorithm in R that categorized millions of records and showed where calls could move to digital self-service.',
       'Identified $16.8M in potential annual savings: $6.3M in call costs and $10.5M in dispatch expenses.',
+      'Built Power BI dashboards that showed the impact of the machine learning analytics.',
       'Cut report execution time from 18 hours to under 60 minutes.',
     ],
-    technologies: ['R', 'SAS', 'Tableau', 'SQL', 'Python', 'Excel/VBA', 'Machine Learning'],
+    technologies: ['R', 'SAS', 'Tableau', 'Power BI', 'SQL', 'Python', 'Excel/VBA', 'Machine Learning'],
   },
 ]
