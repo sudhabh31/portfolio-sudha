@@ -1,35 +1,19 @@
-import { useRef } from 'react'
-import { useGSAP } from '@gsap/react'
-import { gsap } from 'gsap'
 import MagneticButton from '@/components/ui/MagneticButton'
-import { ArrowUpRight, ChevronDown } from 'lucide-react'
+import LinkedinIcon from '@/components/ui/LinkedinIcon'
+import { ArrowUpRight, Download, Mail, MapPin } from 'lucide-react'
 import { siteConfig } from '@/lib/constants'
 import { useContactModal } from '@/lib/ContactContext'
 
 export default function Hero() {
-  const containerRef = useRef<HTMLDivElement>(null)
   const openContact = useContactModal()
 
-  useGSAP(() => {
-    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
-
-    tl.from('.hero-label', { y: 30, opacity: 0, duration: 0.8 })
-      .from('.hero-title-line', { y: 60, opacity: 0, duration: 0.9, stagger: 0.15 }, '-=0.4')
-      .from('.hero-subtitle', { y: 30, opacity: 0, duration: 0.7 }, '-=0.3')
-      .from('.hero-cta', { y: 20, opacity: 0, duration: 0.6, stagger: 0.1 }, '-=0.3')
-      .from('.hero-scroll-indicator', { y: -10, opacity: 0, duration: 0.6 }, '-=0.1')
-      .from('.hero-portrait', { scale: 0.9, opacity: 0, duration: 1.2, ease: 'power2.out' }, '-=1.5')
-  }, { scope: containerRef })
-
   return (
-    <section
-      ref={containerRef}
-      className="relative flex min-h-screen items-center overflow-hidden px-6"
-    >
+    <section className="relative flex items-center overflow-hidden px-6 pb-16 lg:min-h-[calc(100vh-9rem)]">
       {/* Abstract wave background */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <svg
           className="absolute inset-0 h-full w-full"
+          aria-hidden="true"
           viewBox="0 0 1440 900"
           preserveAspectRatio="xMidYMid slice"
           xmlns="http://www.w3.org/2000/svg"
@@ -60,47 +44,77 @@ export default function Hero() {
         </svg>
       </div>
 
-      <div className="relative mx-auto flex max-w-7xl flex-col items-center gap-12 pt-24 lg:flex-row lg:gap-20">
+      <div className="relative mx-auto flex max-w-7xl flex-col items-center gap-10 pt-28 lg:flex-row lg:gap-20">
         {/* Text content */}
-        <div className="flex-1 text-center lg:text-left">
-          <p className="hero-label section-label mb-6">
-            Senior Data & BI Strategist | Analytics | AI | Automation
-          </p>
+        <div className="hero-rise flex-1 text-center lg:text-left">
+          <p className="section-label mb-5">{siteConfig.headline}</p>
 
           <h1 className="mb-6 text-4xl font-extrabold leading-[1.1] tracking-tight text-text-primary md:text-6xl lg:text-7xl">
-            <span className="hero-title-line block">Turning</span>
-            <span className="hero-title-line block">
-              <span className="text-accent">Data</span> into
-            </span>
-            <span className="hero-title-line block">Decisions.</span>
+            Turning <span className="text-accent">Data</span> into Decisions.
           </h1>
 
-          <p className="hero-subtitle mx-auto mb-10 max-w-lg text-lg leading-relaxed text-text-secondary lg:mx-0">
-            10+ years of experience architecting full-stack analytics solutions
-            — from raw data pipelines to customer-facing dashboards. I engineer
-            high-performance solutions that eliminate manual bottlenecks and
-            accelerate executive decision-making.
+          <p className="mx-auto mb-5 max-w-xl text-lg leading-relaxed text-text-secondary lg:mx-0">
+            10+ years building full-stack analytics, from Databricks pipelines to executive and
+            customer-facing dashboards used daily by 100+ users. I lead teams that turn healthcare and
+            enterprise data into revenue, savings, and faster decisions.
           </p>
 
-          <div className="hero-cta flex flex-wrap justify-center gap-4 lg:justify-start">
-            <MagneticButton
-              onClick={openContact}
-              className="bg-accent text-white hover:bg-accent-hover hover:shadow-accent"
-            >
-              Get in Touch <ArrowUpRight size={16} />
-            </MagneticButton>
+          <p className="mx-auto mb-8 flex max-w-xl items-start justify-center gap-2 text-sm font-medium leading-relaxed text-text-primary lg:mx-0 lg:justify-start">
+            <MapPin
+              size={16}
+              aria-hidden="true"
+              className="mt-1 hidden flex-shrink-0 text-accent-strong sm:block"
+            />
+            <span>{siteConfig.status.join(' · ')}</span>
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 lg:justify-start">
+            {siteConfig.resumeUrl && (
+              <MagneticButton
+                href={siteConfig.resumeUrl}
+                className="bg-accent-strong text-white hover:bg-accent-strong-hover hover:shadow-accent"
+              >
+                Download Resume <Download size={16} />
+              </MagneticButton>
+            )}
             <MagneticButton
               href="#projects"
-              className="border border-border bg-surface text-text-primary hover:border-accent hover:text-accent"
+              className={
+                siteConfig.resumeUrl
+                  ? 'border border-border-strong bg-surface text-text-primary hover:border-accent-strong hover:text-accent-strong'
+                  : 'bg-accent-strong text-white hover:bg-accent-strong-hover hover:shadow-accent'
+              }
             >
               View Work
             </MagneticButton>
+            <MagneticButton
+              onClick={openContact}
+              className="border border-border-strong bg-surface text-text-primary hover:border-accent-strong hover:text-accent-strong"
+            >
+              Get in Touch <ArrowUpRight size={16} />
+            </MagneticButton>
+            <a
+              href={siteConfig.links.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-border-strong bg-surface text-text-primary transition-colors hover:border-accent-strong hover:text-accent-strong"
+            >
+              <LinkedinIcon />
+            </a>
+            <a
+              href={`mailto:${siteConfig.email}`}
+              aria-label={`Email ${siteConfig.email}`}
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-border-strong bg-surface text-text-primary transition-colors hover:border-accent-strong hover:text-accent-strong"
+            >
+              <Mail size={18} />
+            </a>
           </div>
         </div>
 
         {/* Portrait / Visual */}
-        <div className="hero-portrait relative flex-shrink-0">
-          <div className="relative h-[350px] w-[350px] md:h-[450px] md:w-[450px]">
+        <div className="relative flex-shrink-0">
+          <div className="relative h-[280px] w-[280px] md:h-[400px] md:w-[400px]">
             {/* Decorative ring */}
             <div className="absolute inset-0 rounded-full border-2 border-dashed border-border/50" />
             <div className="absolute inset-3 rounded-full border border-border/30" />
@@ -108,22 +122,14 @@ export default function Hero() {
             {/* Portrait photo */}
             <img
               src="/portrait.webp"
-              alt={siteConfig.name}
+              alt={`Portrait of ${siteConfig.name}`}
               width={450}
               height={450}
-              decoding="async"
+              fetchPriority="high"
               className="absolute inset-6 h-[calc(100%-48px)] w-[calc(100%-48px)] rounded-full object-cover"
             />
           </div>
         </div>
-      </div>
-
-      {/* Scroll indicator */}
-      <div className="hero-scroll-indicator absolute bottom-8 left-1/2 -translate-x-1/2">
-        <a href="#gallery" className="flex flex-col items-center gap-2 text-text-tertiary transition-colors hover:text-accent">
-          <span className="text-xs font-medium uppercase tracking-widest">Scroll</span>
-          <ChevronDown size={20} className="animate-bounce" />
-        </a>
       </div>
     </section>
   )

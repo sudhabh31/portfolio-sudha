@@ -2,66 +2,65 @@ import type { ExperienceItem } from '@/types'
 
 export const experiences: ExperienceItem[] = [
   {
-    id: 'exp-1',
+    id: 'codametrix',
     role: 'Senior BI & Data Visualization Specialist, Team Lead',
     company: 'CodaMetrix Inc.',
-    period: 'May 2022 — Present',
-    description:
-      'Senior BI Developer and eventual Team Lead who architected 15+ analytics products and spearheaded the technical migration from Dundas to Tableau as the team scaled. Developed specialized, high-impact suites—including a rule-tracking framework that transformed static data to improve automation rates by 3%—and engineered the logic to prove a $100K+ quarterly impact for customers by identifying denials averted by the automation engine. Mentored a growing team of analysts and engineers, leading recurring office hours and learning initiatives to drive organization-wide data literacy.',
-    technologies: ['Tableau', 'Databricks', 'Python', 'D3.js', 'React', 'SQL', 'NLP', 'AI/BI', 'Databricks AI', 'Claude', 'AI'],
+    period: 'May 2022 – May 2026',
+    summary:
+      'Led BI modernization and analytics delivery on Databricks for an AI-powered medical coding platform.',
+    highlights: [
+      'Led a team of 10+ analysts and engineers as a hands-on player-coach, from Agile sprints and resource planning to onboarding and mentoring.',
+      'Led the Dundas-to-Tableau migration on Databricks, delivering $1.4M/year in impact by retiring Dundas, reducing contractor spend, and building to scale.',
+      'Architected 15+ customer-facing analytics products and launched self-service dashboards used daily by 100+ customer and internal users.',
+      'Built predictive denial analytics that surfaced ~$100K per quarter in avoided payer denials.',
+      'Created a rule-tracking framework that saved ~$100K per month and ~3,000 hours of manual coding.',
+      'Delivered workforce capacity and productivity analytics to the CEO, CFO, and Board to guide growth, headcount, and investment decisions.',
+    ],
+    technologies: ['Databricks', 'Tableau', 'Python', 'SQL', 'Redshift', 'AWS S3', 'Jenkins', 'D3.js', 'React'],
   },
   {
-    id: 'exp-2',
-    role: 'Data Analyst I → Senior Data Analyst',
+    id: 'teladoc',
+    role: 'Senior Data Operations Analyst',
     company: 'Teladoc Health (Livongo)',
-    period: 'Aug 2018 — Apr 2022',
-    description:
-      'Promoted three times in 4 years, led the inbound data architecture for the company\'s largest enterprise implementation, managing 7 million covered lives across 20+ custom feeds. Engineered an automated "Zero-Touch" integrity gateway using Python and Jenkins to replace manual file-review processes. Developed Python-based test data generators for mocked clinical and claims data with zero PHI/PII exposure. Overhauled the onboarding program with specialized learning initiatives, mock data, and Sandbox tickets to ensure 12+ new hires were fully prepared for production-grade contribution.',
-    technologies: ['Python', 'PostgreSQL', 'SQL', 'Jenkins', 'AWS S3', 'Metabase', 'SFTP'],
+    period: 'Aug 2018 – Apr 2022',
+    summary:
+      'Promoted three times in four years while owning data pipelines and analytics for the largest enterprise healthcare accounts.',
+    highlights: [
+      "Led inbound data architecture for the company's largest enterprise implementation, covering 7M lives.",
+      'Managed 20+ custom client feeds and oversaw 100+ automated feeds through SFTP and S3 ingestion pipelines.',
+      'Built fraud and duplicate-account detection that prevented ~$5M per year in unnecessary spend.',
+      'Automated file validation, error reporting, and data quality checks with Python and Jenkins, replacing manual review.',
+      'Developed synthetic claims data generators with zero PHI/PII exposure and revamped onboarding for 12 new hires.',
+    ],
+    technologies: ['Python', 'SQL', 'PostgreSQL', 'Jenkins', 'AWS S3', 'SFTP', 'Metabase'],
   },
   {
-    id: 'exp-3',
-    role: 'Automation Intern',
-    company: 'Mid-Size Manufacturing Firm',
-    period: 'Jan 2018 — May 2018',
-    description:
-      'Partnered with a team of three to automate the entire weekly analytics suite for a mid-size manufacturing operation that had been running every report manually in Excel. Engineered Excel VBA solutions that reduced a multi-day reporting cycle to a single button click. Led the change management effort by training end users on how to modify formulas, update machine tags, and maintain the automated workflows independently.',
-    technologies: ['Excel/VBA', 'Analytics', 'Process Automation'],
-  },
-  {
-    id: 'exp-4',
+    id: 'facebook',
     role: 'Data Analyst',
-    company: 'Facebook Advertising Solutions (Spectraforce)',
-    period: 'Jun 2015 — Nov 2015',
-    description:
-      'Built automated KPI reporting pipelines in R and Excel/VBA to standardize performance benchmarking across high-spend enterprise accounts. Led a high-visibility, real-time sentiment analytics project for a major international diplomatic event, providing instant audience engagement insights during a high-stakes window. Delivered large-scale campaign optimizations that improved targeting precision and ROI for global brands.',
-    technologies: ['R', 'Excel/VBA', 'SQL', 'Analytics'],
+    company: 'Facebook Advertising Solutions (via Spectraforce)',
+    period: 'Jun 2015 – Nov 2015',
+    summary:
+      'Delivered enterprise-scale advertising analytics for high-spend enterprise accounts.',
+    highlights: [
+      'Built automated KPI reporting pipelines in R and Excel/VBA that standardized performance benchmarking across high-spend enterprise advertising accounts.',
+      'Led a high-visibility, real-time sentiment analytics project for a major international diplomatic event, delivering instant audience-engagement insights under a high-stakes deadline.',
+      'Delivered large-scale campaign optimizations that improved targeting precision and ROI for global brands.',
+    ],
+    technologies: ['R', 'Excel/VBA', 'SQL', 'Campaign Analytics', 'Sentiment Analysis'],
   },
   {
-    id: 'exp-5',
+    id: 'musigma',
     role: 'Data Analyst',
-    company: 'MuSigma Business Solutions Inc.',
-    period: 'Aug 2013 — Apr 2015',
-    description:
-      'As part of an analytics squad for a Fortune 100 tech client, engineered a Supervised Machine Learning process to automate fraud detection and dispatch by analyzing mountains of unstructured call logs. Built a training dataset from statistically significant samples to develop a Topic Modeling algorithm in R, which categorized millions of records to identify opportunities for diverting traffic to digital self-service tools. This optimization lowered call rates and reduced high-liability warranty dispatch spend, contributing to $16.8M in potential annual savings while cutting report execution time from 18 hours to under 60 minutes.',
-    technologies: ['R', 'SAS', 'Tableau', 'Excel/VBA', 'SQL', 'Python', 'Machine Learning'],
-  },
-  {
-    id: 'exp-6',
-    role: 'Design Intern',
-    company: 'Honeywell Automation Limited',
-    period: 'Jul 2012 — Dec 2012',
-    description:
-      'Analyzed and synthesized output data from hundreds of thermal simulations for heating and cooling systems designed at the facility. Translated complex simulation results into actionable insights and presented findings to engineering teams, supporting design decisions for Honeywell\'s industrial automation product line.',
-    technologies: ['AutoCAD', 'Excel', 'Engineering Design', 'Automation'],
-  },
-  {
-    id: 'exp-7',
-    role: 'Vocational Education Intern',
-    company: 'GMR Varalakshmi Foundation',
-    period: 'May 2010 — Aug 2010',
-    description:
-      'Contributed to a vocational education initiative, teaching English to electrical trade students and co-drafting technical course textbooks. Helped bridge language and literacy gaps to ensure students could engage with standardized training materials and pursue certification pathways.',
-    technologies: ['Vocational Education', 'Technical Writing', 'Curriculum Development'],
+    company: 'MuSigma Business Solutions',
+    period: 'Aug 2013 – Apr 2015',
+    summary:
+      'Applied machine learning to service and call center operations for a Fortune 100 technology client.',
+    highlights: [
+      'Engineered a supervised machine learning process that automated fraud detection and dispatch analysis using unstructured call logs.',
+      'Developed a topic-modeling algorithm in R that categorized millions of records and showed where calls could move to digital self-service.',
+      'Identified $16.8M in potential annual savings: $6.3M in call costs and $10.5M in dispatch expenses.',
+      'Cut report execution time from 18 hours to under 60 minutes.',
+    ],
+    technologies: ['R', 'SAS', 'Tableau', 'SQL', 'Python', 'Excel/VBA', 'Machine Learning'],
   },
 ]

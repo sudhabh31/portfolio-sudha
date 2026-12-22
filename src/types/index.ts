@@ -3,7 +3,8 @@ export interface ExperienceItem {
   role: string
   company: string
   period: string
-  description: string
+  summary: string
+  highlights: string[]
   technologies: string[]
 }
 

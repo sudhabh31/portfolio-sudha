@@ -7,6 +7,8 @@
   --color-surface-elevated: #FFFFFF;
   --color-accent: #F97316;
   --color-accent-hover: #EA580C;
+  --color-accent-strong: #C2410C;
+  --color-accent-strong-hover: #9A3412;
   --color-accent-light: rgba(249, 115, 22, 0.1);
   --color-text-primary: #1E293B;
   --color-text-secondary: #64748B;
@@ -37,6 +39,23 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+:focus-visible {
+  outline: 2px solid var(--color-accent-strong);
+  outline-offset: 3px;
+}
+
+/* Hero entrance: movement only, so content is never hidden */
+@keyframes rise {
+  from { transform: translateY(16px); }
+}
+.hero-rise {
+  animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-rise { animation: none; }
+}
+
 /* Glass utilities */
 .glass {
   background: rgba(255, 255, 255, 0.8);
@@ -61,7 +80,7 @@ body {
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 
 /* Prose overrides for blog */
