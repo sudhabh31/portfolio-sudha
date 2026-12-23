@@ -128,7 +128,7 @@ function PipelineFlow() {
 
       {/* Bottom label */}
       <text x={177} y={115} textAnchor="middle" fontSize={6} fontFamily="Inter, sans-serif" fill={MUTED}>
-        18h → &lt;60 min execution
+        8h → &lt;60 min execution
       </text>
 
       {/* Footer context */}
@@ -202,13 +202,13 @@ function ImpactDashboard() {
         Execution Speed
       </text>
       <text x={344} y={58} fontSize={18} fontWeight={800} fontFamily="Inter, sans-serif" fill={GOLD}>
-        94%
+        85%+
       </text>
-      <text x={383} y={58} fontSize={8} fontWeight={600} fontFamily="Inter, sans-serif" fill={GOLD}>
+      <text x={392} y={58} fontSize={8} fontWeight={600} fontFamily="Inter, sans-serif" fill={GOLD}>
         faster
       </text>
       <text x={344} y={70} fontSize={6} fontFamily="Inter, sans-serif" fill={MUTED}>
-        18 hours → under 60 minutes
+        8 hours → under 60 minutes
       </text>
       {/* Speed gauge */}
       <path d="M460,68 A18,18 0 0,1 425,68" fill="none" stroke="#E2E8F0" strokeWidth={3} strokeLinecap="round" />

@@ -236,7 +236,7 @@ export const projects: ProjectItem[] = [
             'ML-Driven Classification — A training dataset was built from statistically significant samples to develop a Topic Modeling algorithm in R, categorizing call intents at scale.',
             'Content Gap Analysis — Call categories were mapped against website FAQs and troubleshooting guides to pinpoint where digital self-service was failing or missing.',
             'Dispatch Optimization Logic — Calls that could be resolved digitally were flagged, preventing unnecessary truck rolls (site visits) and reducing dispatch spend.',
-            'Performance Infrastructure — The framework was built on R, Tableau, and Excel/VBA, reducing analytics execution time from 18 hours to under 1 hour.',
+            'Performance Infrastructure — The framework was built on R, Tableau, and Excel/VBA, reducing analytics execution time from 8 hours to under 1 hour.',
           ],
         },
         {
@@ -244,7 +244,7 @@ export const projects: ProjectItem[] = [
           content: '',
           bullets: [
             '$16.8M in Potential Savings — $6.3M in call cost reductions and $10.5M in dispatch expense optimizations identified.',
-            '94% Faster Insights — Reporting lifecycle reduced from 18 hours to under 60 minutes, enabling daily tracking of operational impact.',
+            '85%+ Faster Insights — Reporting lifecycle reduced from 8 hours to under 60 minutes, enabling daily tracking of operational impact.',
             'Liability Reduction — In-warranty dispatch spend dropped significantly, decreasing a major financial liability for the customer.',
           ],
         },
