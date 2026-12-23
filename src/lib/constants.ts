@@ -7,8 +7,7 @@ export const siteConfig = {
   },
   email: 'sudhabh31@gmail.com',
   status: ['Chicago area', 'Open to remote/hybrid'],
-  // Add public/resume.pdf, then set this to '/resume.pdf' to show the Download Resume buttons.
-  resumeUrl: '',
+  resumeUrl: '/resume.pdf',
 }
 
 export const navItems = [

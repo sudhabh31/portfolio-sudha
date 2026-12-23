@@ -13,7 +13,7 @@ export const experiences: ExperienceItem[] = [
       'Led the Dundas-to-Tableau migration on Databricks, delivering $1.4M/year in impact by retiring Dundas, reducing contractor spend, and building to scale.',
       'Architected 15+ customer-facing analytics products and launched self-service dashboards used daily by 100+ customer and internal users.',
       'Built predictive models that forecast payer denials, surfacing ~$100K per quarter in avoided denials.',
-      'Created a rule-tracking framework that saved ~$100K per month and ~3,000 hours of manual coding.',
+      'Created a rule-tracking framework that saved ~$100K and ~3,000 team hours of manual coding per month.',
       'Delivered workforce capacity and productivity analytics to the CEO, CFO, and Board to guide growth, headcount, and investment decisions.',
     ],
     technologies: ['Databricks', 'Tableau', 'Python', 'SQL', 'Redshift', 'AWS S3', 'Jenkins', 'D3.js', 'React'],
