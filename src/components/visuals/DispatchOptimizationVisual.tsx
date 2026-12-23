@@ -201,10 +201,10 @@ function ImpactDashboard() {
       <text x={344} y={40} fontSize={5.5} fontWeight={600} fontFamily="Inter, sans-serif" fill={GOLD} opacity={0.9}>
         Execution Speed
       </text>
-      <text x={344} y={58} fontSize={18} fontWeight={800} fontFamily="Inter, sans-serif" fill={GOLD}>
+      <text x={344} y={58} fontSize={16} fontWeight={800} fontFamily="Inter, sans-serif" fill={GOLD}>
         85%+
       </text>
-      <text x={392} y={58} fontSize={8} fontWeight={600} fontFamily="Inter, sans-serif" fill={GOLD}>
+      <text x={394} y={58} fontSize={6} fontWeight={600} fontFamily="Inter, sans-serif" fill={GOLD}>
         faster
       </text>
       <text x={344} y={70} fontSize={6} fontFamily="Inter, sans-serif" fill={MUTED}>
