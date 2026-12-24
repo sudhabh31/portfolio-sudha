@@ -47,7 +47,7 @@ export const projects: ProjectItem[] = [
     id: 'proj-2',
     title: 'Denial Analytics Engine',
     description:
-      'Architected the \'Avoided Loss\' framework to quantify a $100K+ quarterly ROI for AI-automated claims.',
+      'Architected the \'Avoided Loss\' framework to quantify ~$100K in quarterly ROI for AI-automated claims.',
     image: '/images/projects/denial-analytics.jpg',
     technologies: ['Tableau', 'SQL', 'Databricks', 'Python'],
     visual: 'denial-analytics',
@@ -75,7 +75,7 @@ export const projects: ProjectItem[] = [
           title: 'The Impact',
           content: '',
           bullets: [
-            'Quantified the Invisible — Customers could see a documented $100K+ in quarterly savings that would have otherwise been lost to manual processing errors.',
+            'Quantified the Invisible — Customers could see a documented ~$100K in quarterly savings that would have otherwise been lost to manual processing errors.',
             'Strategic Alignment — Findings were presented to executive stakeholders, shifting the conversation from technical automation rates to bottom-line capital protection.',
             'Customer Transparency — The dashboard surfaces exactly which denial reasons are being mitigated by the AI, giving customers full visibility into the health of their revenue cycle.',
           ],
@@ -171,7 +171,7 @@ export const projects: ProjectItem[] = [
     id: 'proj-5',
     title: 'The Data Integrity Gateway',
     description:
-      'Engineering a \'Zero-Touch\' Data Integrity Gateway: Automating end-to-end validation, error-coding, and client feedback loops to reclaim 30% of daily operational bandwidth.',
+      'Engineering a \'Zero-Touch\' Data Integrity Gateway: Automating end-to-end validation, error-coding, and client feedback loops to eliminate ~80 hours of manual review per month.',
     image: '/images/projects/pipeline-automation.jpg',
     technologies: ['Python', 'Jenkins', 'AWS S3', 'SFTP', 'PostgreSQL'],
     visual: 'data-integrity',
@@ -180,7 +180,7 @@ export const projects: ProjectItem[] = [
       sections: [
         {
           title: 'The Challenge',
-          content: 'As enterprise data volume scaled, the ingestion process became a high-risk bottleneck. 8+ mission-critical files arrived daily, each requiring a four-step manual process: integrity checks, receipt acknowledgement, error reporting, and final deployment. This consumed roughly 3 hours every morning, delaying production updates and keeping the team in a constant catch-up cycle.',
+          content: 'As enterprise data volume scaled, the ingestion process became a high-risk bottleneck. 8+ mission-critical files arrived daily, each requiring a four-step manual process: integrity checks, receipt acknowledgement, error reporting, and final deployment. This consumed about 80 hours a month, delaying production updates and keeping the team in a constant catch-up cycle.',
         },
         {
           title: 'The Solution',
@@ -200,7 +200,7 @@ export const projects: ProjectItem[] = [
           title: 'The Impact',
           content: '',
           bullets: [
-            'Reclaimed 3+ Hours Daily — The morning manual process was fully automated, letting the team start each day focused on high-level architecture instead of data cleaning.',
+            'Eliminated ~80 Hours a Month — The morning manual process was fully automated, letting the team start each day focused on high-level architecture instead of data cleaning.',
             'Zero-Latency Client Reporting — Enterprise partners went from waiting days for feedback to receiving automated error manifests in minutes, accelerating the data correction cycle significantly.',
             'Production-Grade Scalability — A consistent, rigorous validation standard protects the production environment from schema drift and data corruption as the client base grows.',
           ],
@@ -245,7 +245,7 @@ export const projects: ProjectItem[] = [
           bullets: [
             '$16.8M in Potential Savings — $6.3M in call cost reductions and $10.5M in dispatch expense optimizations identified.',
             '85%+ Faster Insights — Reporting lifecycle reduced from 8 hours to under 60 minutes, enabling daily tracking of operational impact.',
-            'Liability Reduction — In-warranty dispatch spend dropped significantly, decreasing a major financial liability for the customer.',
+            'Liability Reduction — Identified ways to cut in-warranty dispatch spend, a major financial liability for the customer.',
           ],
         },
       ],

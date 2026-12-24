@@ -14,7 +14,7 @@ In healthcare analytics, the stakes are different. A dashboard isn't just a visu
 Most people think of "data analytics" as the dashboard at the end. But the real work is the full vertical:
 
 ### 1. Data Ingestion
-Raw data arrives through SFTP connections, S3 bucket transfers, and API integrations. At Teladoc, I managed 100+ automated file feeds through GoAnywhere. At CodaMetrix, we ingest from Databricks' data lake.
+Raw data arrives through SFTP connections, S3 bucket transfers, and API integrations. At Teladoc, I managed 100+ automated file feeds through GoAnywhere. At CodaMetrix, we ingested from Databricks' data lake.
 
 ### 2. Transformation & Modeling
 This is where domain expertise matters most. In healthcare:

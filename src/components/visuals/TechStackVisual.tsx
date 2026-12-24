@@ -315,10 +315,10 @@ function ImpactView() {
 
         {/* Big number */}
         <text x={110} y={72} textAnchor="middle" fontSize={20} fontWeight={800} fontFamily="Inter, sans-serif" fill={TEAL}>
-          ~30%
+          ~80 hrs
         </text>
         <text x={110} y={88} textAnchor="middle" fontSize={5.5} fontFamily="Inter, sans-serif" fill={MUTED}>
-          ops time recovered
+          manual review cut per month
         </text>
       </g>
 

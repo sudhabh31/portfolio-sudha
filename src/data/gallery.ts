@@ -59,7 +59,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-6',
     title: 'Team Leadership & Mentoring',
-    description: 'Mentored 20+ analysts and engineers from orientation to full contribution. Led office hours, learning initiatives, and onboarding programs.',
+    description: 'Mentored 12 new hires from onboarding to full contribution. Led office hours, learning initiatives, and onboarding programs.',
     image: '/images/gallery/leadership.jpg',
     category: 'Leadership',
     bullets: [

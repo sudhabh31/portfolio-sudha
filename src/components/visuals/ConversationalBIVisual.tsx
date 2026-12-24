@@ -436,7 +436,7 @@ function ArchitectureDetail() {
           <text x={373} y={89} textAnchor="middle" fontSize={3.5} fill={MUTED}>Denial Rate</text>
 
           <rect x={396} y={76} width={38} height={16} rx={2} fill={GREEN} opacity={0.06} stroke={GREEN} strokeWidth={0.4} />
-          <text x={415} y={83} textAnchor="middle" fontSize={4.5} fontWeight={600} fill={GREEN}>$100K+</text>
+          <text x={415} y={83} textAnchor="middle" fontSize={4.5} fontWeight={600} fill={GREEN}>~$100K</text>
           <text x={415} y={89} textAnchor="middle" fontSize={3.5} fill={MUTED}>Savings</text>
 
           <rect x={438} y={76} width={38} height={16} rx={2} fill={ORANGE} opacity={0.06} stroke={ORANGE} strokeWidth={0.4} />

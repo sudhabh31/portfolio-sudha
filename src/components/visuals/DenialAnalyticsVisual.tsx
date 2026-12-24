@@ -128,7 +128,7 @@ function FlowAnimation() {
           x={445} y={86} textAnchor="middle" fontSize={16} fontWeight={800} fontFamily="Inter, sans-serif" fill={GREEN}
           initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 2.0, duration: 0.4 }}
         >
-          $100K+
+          ~$100K
         </motion.text>
         <text x={445} y={99} textAnchor="middle" fontSize={7} fontFamily="Inter, sans-serif" fill={MUTED}>
           per quarter

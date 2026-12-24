@@ -61,7 +61,7 @@ export default function HealthcareAnalyticsVisual() {
         <rect x={355} y={40} width={42} height={50} rx={6} fill={GOLD} opacity={0.08} />
         <rect x={355} y={40} width={42} height={50} rx={6} fill="none" stroke={GOLD} strokeWidth={1.3} />
         <text x={376} y={62} textAnchor="middle" fontSize={12} fontWeight={800} fontFamily="Inter, sans-serif" fill={GOLD}>
-          $100K+
+          ~$100K
         </text>
         <text x={376} y={76} textAnchor="middle" fontSize={6} fontFamily="Inter, sans-serif" fill={MUTED}>
           quarterly

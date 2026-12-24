@@ -1,7 +1,7 @@
 const stats = [
   { value: '10+', label: 'years in data and analytics' },
-  { value: '10+', label: 'analysts and engineers led' },
   { value: '$1.4M', label: 'yearly impact from BI modernization' },
+  { value: '~$5M', label: 'yearly spend prevented through fraud detection' },
   { value: '15+', label: 'customer-facing analytics products' },
   { value: '100+', label: 'daily dashboard users' },
 ]

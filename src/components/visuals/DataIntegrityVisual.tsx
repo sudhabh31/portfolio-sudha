@@ -241,16 +241,16 @@ function ImpactView() {
           Reclaimed Bandwidth
         </text>
         <text x={52} y={54} fontSize={5} fontWeight={500} fontFamily="Inter, sans-serif" fill={MUTED}>
-          ~50% Daily Capacity
+          Manual review per month
         </text>
 
         {/* Large metric */}
-        <text x={75} y={80} fontSize={22} fontWeight={800} fontFamily="Inter, sans-serif" fill={TEAL}>
-          4hrs
+        <text x={58} y={80} fontSize={20} fontWeight={800} fontFamily="Inter, sans-serif" fill={TEAL}>
+          80hrs
         </text>
 
         {/* Strikethrough */}
-        <line x1={62} y1={75} x2={118} y2={75} stroke={RED} strokeWidth={2} opacity={0.6} />
+        <line x1={56} y1={74} x2={118} y2={75} stroke={RED} strokeWidth={2} opacity={0.6} />
         <text x={135} y={80} textAnchor="middle" fontSize={14} fontWeight={800} fontFamily="Inter, sans-serif" fill={GREEN}>
           0
         </text>
